@@ -36,13 +36,6 @@ Sou profissional de Dados focado em transformar grandes volumes de informações
 
 ---
 
-### 📊 Repositórios & Projetos
-
-| Projeto | Descrição | Stack |
-| :--- | :--- | :--- |
-| 🔹 [**Projetos de Análise de Dados com Python**](https://github.com/douglasdamorim/projetos-python) | Estudos práticos de tratamento, análise exploratória de dados (EDA) e geração de insights com Python. | `Python` `Pandas` `Matplotlib` `Seaborn` |
-
----
 
 ### 🤝 Vamos nos conectar?
 
