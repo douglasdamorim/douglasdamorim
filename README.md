@@ -1,6 +1,6 @@
 # Olá, eu sou o Douglas Amorim! 👋🏾
 
-**Data Analyst | Analytics Engineer**  
+**Data Analyst | Analytics Engineer | Data Engineer**  
 📍 Recife, Pernambuco, Brasil
 
 Sou profissional de Dados focado em transformar grandes volumes de informações em **modelos analíticos confiáveis** e **insights estratégicos** que geram impacto real no negócio. Atuo conectando a engenharia analítica à visualização de dados — desde a extração, tratamento e modelagem dimensional até a construção de análises e dashboards que apoiam tomadas de decisão assertivas.
